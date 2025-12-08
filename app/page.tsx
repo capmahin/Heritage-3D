@@ -10,11 +10,11 @@ import TestModelLoader from '@/components/TestModelLoader';
 
 export default function HomePage() {
   return (
-    <div className="relative w-full h-screen">
-      <div className="absolute top-4 left-4 z-50 bg-black/70 text-white p-2 rounded text-sm">
+    <div className="relative w-full h-screen overflow-hidden">
+      <div className="absolute top-4 left-4 z-50 bg-black/70 text-white p-2 rounded text-sm max-w-xs md:max-w-md">
         Heritage Building 3D Model (Press 'T' to toggle view)
       </div>
-      <div className="absolute top-4 right-4 z-50 bg-black/70 text-white p-2 rounded text-sm">
+      <div className="absolute top-4 right-4 z-50 bg-black/70 text-white p-2 rounded text-sm max-w-xs md:max-w-md">
         Lighting: Press 1-5 for different effects
       </div>
       <ErrorBoundary>

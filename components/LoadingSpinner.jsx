@@ -2,33 +2,21 @@
 
 export default function LoadingSpinner() {
   return (
-    <div className="absolute inset-0 flex flex-col items-center justify-center bg-gradient-to-br from-blue-50 to-gray-100">
-      {/* Animated 3D Spinner */}
-      <div className="relative w-32 h-32 mb-8">
-        {/* Outer ring */}
-        <div className="absolute inset-0 border-4 border-blue-200 rounded-full animate-ping" />
+    <div className="fixed inset-0 flex items-center justify-center bg-black/50 z-50">
+      <div className="flex flex-col items-center">
+        <div className="relative">
+          {/* Main spinner */}
+          <div className="w-16 h-16 border-4 border-blue-500 border-t-transparent rounded-full animate-spin"></div>
+          
+          {/* Inner dot */}
+          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-blue-500 rounded-full"></div>
+        </div>
         
-        {/* Middle ring */}
-        <div className="absolute inset-4 border-4 border-transparent rounded-full border-t-blue-500 animate-spin" />
+        {/* Loading text */}
+        <p className="mt-4 text-white font-medium">Loading 3D Model...</p>
         
-        {/* Inner ring */}
-        <div className="absolute inset-8 border-4 border-transparent rounded-full border-b-blue-700 animate-spin-slow" />
-        
-        {/* Center sphere */}
-        <div className="absolute inset-12 bg-gradient-to-r from-blue-500 to-blue-600 rounded-full animate-pulse" />
-      </div>
-
-      {/* Loading text with dots animation */}
-      <div className="text-center">
-        <h2 className="text-2xl font-bold text-gray-800 mb-2">
-          Loading Heritage Experience
-        </h2>
-        <p className="text-gray-600 mb-4">
-          Preparing your 3D interactive journey
-        </p>
-        
-        {/* Progress dots */}
-        <div className="flex justify-center space-x-2">
+        {/* Progress indicators */}
+        <div className="flex justify-center space-x-2 mt-4">
           {[...Array(5)].map((_, i) => (
             <div
               key={i}
@@ -39,7 +27,7 @@ export default function LoadingSpinner() {
         </div>
         
         {/* Progress bar */}
-        <div className="w-64 h-2 bg-gray-200 rounded-full overflow-hidden mt-8">
+        <div className="w-64 h-2 bg-gray-700 rounded-full overflow-hidden mt-8">
           <div 
             className="h-full bg-gradient-to-r from-blue-400 to-blue-600 rounded-full animate-progress"
             style={{ width: '85%' }}
@@ -47,14 +35,14 @@ export default function LoadingSpinner() {
         </div>
         
         {/* Loading tips */}
-        <div className="mt-8 space-y-1">
-          <p className="text-sm text-gray-500">
+        <div className="mt-8 space-y-1 text-center max-w-md">
+          <p className="text-sm text-gray-300">
             🔄 Loading 3D models...
           </p>
-          <p className="text-sm text-gray-500">
+          <p className="text-sm text-gray-300">
             📊 Initializing navigation system...
           </p>
-          <p className="text-sm text-gray-500">
+          <p className="text-sm text-gray-300">
             🌐 Setting up multilingual interface...
           </p>
         </div>
@@ -73,12 +61,8 @@ export default function LoadingSpinner() {
           100% { width: 85%; }
         }
         
-        .animate-spin-slow {
-          animation: spin-slow 3s linear infinite;
-        }
-        
         .animate-progress {
-          animation: progress 2s ease-in-out infinite;
+          animation: progress 3s ease-in-out infinite;
         }
       `}</style>
     </div>
