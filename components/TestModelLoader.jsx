@@ -62,7 +62,7 @@ export default function TestModelLoader() {
   };
 
   return (
-    <div className="fixed top-4 right-4 bg-white p-4 rounded-lg shadow-lg z-50 max-w-xs">
+    <div className="fixed top-4 right-4 bg-white p-4 rounded-lg shadow-lg z-50 max-w-xs hidden md:block">
       <h3 className="font-bold mb-2">Heritage Building Test</h3>
       <div className="mb-2">
         Status: <span className="font-mono">{status}</span>

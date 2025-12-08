@@ -88,7 +88,7 @@ export default function NavigationHistory() {
   };
 
   return (
-    <div className="absolute bottom-20 left-4 z-10">
+    <div className="absolute bottom-20 left-4 z-10 hidden md:block">
       <div className="bg-white/90 backdrop-blur-sm rounded-xl p-4 shadow-2xl border border-gray-200 max-w-sm">
         {/* Navigation Controls */}
         <div className="flex items-center justify-between mb-4">
